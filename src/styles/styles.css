@@ -1,0 +1,600 @@
+@import url("./global.css");
+
+body{
+    background-color: var(--color-black); /*altera a cor do fundo*/
+}
+header{
+    display: flex; /*permite organizar os elementos de forma flexível*/
+    justify-content: space-evenly; /*Alinhamento horizontal com as estremidades organizadas com as mesmas medidas de distancia*/
+    align-items: center; /*Alinhamento no centro*/
+    padding: 20px 0px; /*Espaçmento interno*/
+}
+
+.nav-header ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.nav-header-item{
+    color: var( --color-grey);
+    text-decoration: none;
+    font-family: var(--font-title);
+}
+.active{
+    color:var( --color-pink);
+    font-weight: bold;
+}
+
+.btn-header{
+    background-color: var(--color-pink);
+    padding: 8px 24px;
+    border-radius: 10px;
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: bold;
+    font-family: var(--font-title);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 60px 0px;
+}
+
+.content-main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+    main .section-indicator{
+        align-self: self-start;
+    }
+
+    .menu-mobile{
+        display: none;
+    }
+
+.section-indicator{
+    display: flex;
+    gap: 8px;
+    color: var(--color-pink);
+    border: 1px solid var(--color-d-gray);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-family: var(--font-title);
+    font-weight: bold;
+    font-size: var(--font-body4);
+}
+
+h1{
+    color: var(--color-white);
+    width: 549px;
+    font-size: var( --font-h1);
+    font-family: var(--font-title);
+    text-transform: capitalize;
+
+}
+
+h1 span{
+    color: var(--color-pink);
+}
+
+main p{
+    width: 546px;
+}
+
+.container-btn-main{
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary{
+    background-color: var(--color-pink);
+    color: var(--color-white);
+    border-radius: 10px;
+    padding: 14px 24px;
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-size: var(--font-body2);
+}
+.btn-secondary{
+    border: 1.5px solid var(--color-d-gray);
+    color: var(--color-white);
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-body);
+    font-size: var(--font-body3);
+}
+
+.section-statistics{
+    display: flex;
+    align-items: center;
+    gap: 56px;
+    justify-content: center;
+    background-color: var(--color-l-black);
+    padding: 40px 0px;
+}
+
+.statistics-item{
+    text-align: center;
+    gap: 20px;
+    flex-direction: column;
+    display: flex;
+}
+
+.statistics-number{
+    color: var(--color-pink);
+    font-size: var(--font-h2);
+    font-family: var(--font-title);
+
+}
+
+.statistics-description{
+    font-family: var(--font-body);
+    font-size: var(--font-body2);
+}
+
+/* .section-destinations{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0px;
+}
+
+.section-popular{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+.section-destiny{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding: 40px 0px;
+    
+}
+
+
+.content-destiny{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.content-destiny p{
+    width: 572px;
+}
+
+.card-destiny{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 364px;
+    background-color: var(--color-l-black);
+    border-radius: 20px;
+}
+
+.card-destiny-informations{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.card-destiny-informations h3{
+    color: var(--color-white);
+    text-align: center;
+}
+
+.destiny-reviews{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.destiny-reviews-strars{
+    display: flex;
+    gap: 5px;
+}
+
+.destiny-reviews p{
+    font-size: var(--font-body4);
+}
+
+.destiny-details{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.destiny-details-duration{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.destiny-details-duration p{
+    font-size: var(--font-body4);
+}
+
+.destiny-card-price{
+    font-family: var(--font-title);
+    color: var(--color-white);
+    font-weight: bold;
+    font-size: var(--font-h4);
+}
+
+.btn-book-now{
+    background-color: var(--color-pink);
+    padding: 10px 0px;
+    text-align: center;
+    color: var(--color-white);
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: var(--font-title);
+    font-weight: bold;
+    font-size: var(--font-body3);
+}
+
+.cards-destiny-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.section-highlights{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding: 60px 0px;
+    background-color: var(--color-l-black);
+}
+
+.container-card-highlights{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+.card-highlights{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 80px 35px;
+    width: 363px;
+    border-radius: 20px;
+    color: var(--color-black);
+    text-align: center;
+    background-color: var(--color-black);
+}
+
+/* .section-comments{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 0px;
+}
+
+.card-comments-information{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 364px;
+    text-align: center;
+    padding: 30px;
+
+}
+
+.container-card-review{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+} */
+
+.section-testimonials{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+.card-review{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--color-l-black);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.user-review{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.user-review h3{
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: var(--font-h4);
+}
+
+.card-review p{
+    color: var(--color-grey);
+    font-size: var(--font-body4);
+    width: 264px;
+    font-weight: 500;
+}
+
+.container-reviews{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.section-faq{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-l-black);
+    padding: 40px 0px;
+    gap: 60px;
+
+}
+
+.faq-items{
+    background-color: var(--color-black);
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    width: 1138px;
+    padding: 30px;
+    border-radius: 10px;
+    border-bottom: 1px solid var(--color-d-gray);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.faq-items:hover{
+    background-color: var(--color-pink);
+}
+
+.faq-items h3{
+    color: var(--color-white);
+    font-size: var(--font-h4);
+    font-family: var(--font-title);
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 0px;
+}
+
+.footer-navigation{
+    display: flex;
+    align-items: flex-start;    
+    gap: 60px;
+}
+
+.footer-navigation-item{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.footer-navigation-item h2{
+    font-size: var(--font-body1);
+    font-family: var(--font-body);
+    font-weight: 400;
+}
+
+.footer-nav ul{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;   
+    list-style: none; 
+}
+
+.footer-nav ul li a{
+    text-decoration: none;
+    color: var(--color-grey);
+    font-family: var(--font-body);
+    font-size: var(--font-body2);
+}
+
+.footer-updates{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-updates h2{
+    font-size: var(--font-body1);
+    font-family: var(--font-body);
+    font-weight: 400;
+    width: 198px;
+}
+
+.footer-updates form{
+    display: flex;
+    justify-content: space-between;
+    width: 385px;  
+    border-bottom: 0.5px solid var(--color-d-gray);      
+    padding-bottom: 16px;
+}
+
+.footer-updates form input{
+    padding: 12px 2px;
+    background-color: transparent;
+    color: var(--color-white);   
+    font-size: var(--font-body2);  
+    outline: none; 
+}
+
+.footer-updates form button{
+    display: flex;
+    align-items: center;
+    justify-content: center;    
+    background-color: var(--color-pink);    
+    border-radius: 100%;
+    padding: 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.footer-updates form button:hover{
+    background-color: #a10073;
+}
+
+@media(max-width: 884px){
+    main{
+        gap: 10px;
+    }
+
+    h1{
+        font-size: var(--font-h2);
+        width: 500px;
+    }
+    .illustration-hero{
+        width: 350px;
+    }
+
+.card-destiny{
+     width: 280px;
+}
+
+.destiny-reviews p{
+    font-size: 12px;
+}
+
+.card-highlights{
+    width: 290px;
+}
+
+.container-reviews{
+grid-template-columns: repeat(2, 1fr);
+}
+
+.faq-items{
+    width: 850px;
+}
+
+.logo-footer{
+    display: none;
+}
+
+}
+
+@media(max-width: 480px){
+    .menu-mobile{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .menu-mobile span{
+        padding: 2px 10px;
+        background-color: var(--color-pink);
+
+    }
+
+    .nav-header, .conteiner-btn-header{
+        display: none;
+    }
+    main{
+        flex-direction: column-reverse;
+    
+    }
+    .content-main h1{
+        font-size: 25px;
+        width: 380px;
+       
+    }
+
+    .content-main p{
+        font-size: 15px;
+        width: 380px;
+        text-align: center;
+    }
+
+    .content-main{
+        width: 380px;
+    }
+
+    .section-statistics{
+        flex-direction: column;
+    }
+
+    .cards-destiny-container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .content-destiny{
+        width: 380px;
+    }
+    .content-destiny h2{
+        font-size: 25px;
+        width: 380px;
+    }
+
+    .content-destiny p{
+        font-size: 15px;
+    }
+
+    .card-destiny-informations p{
+        width: 380px;
+       
+    }
+   
+
+    
+.container-card-highlights{
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-destiny-informations p{
+    align-items: center;
+    width: 380px;
+}
+
+.container-reviews{
+    grid-template-columns: repeat(1, 1fr);
+
+}
+
+.faq-items{
+    width: 300px;
+}
+
+.logo-footer{
+    display: none;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    /* text-align: center; */
+    
+    
+}
+
+
+}
